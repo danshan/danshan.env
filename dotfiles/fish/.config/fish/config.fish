@@ -1,5 +1,10 @@
 set fish_greeting
 
+# Fish reads feature flags before config.fish, so this applies on the next start.
+if not contains -- no-query-term $fish_features
+    set -Ua fish_features no-query-term
+end
+
 set -gx PATH "$HOME/.local/bin" "$HOME/.bin" $PATH
 
 # Homebrew
@@ -116,3 +121,5 @@ export HF_HUB_DOWNLOAD_TIMEOUT=86400
 #export HF_HUB_DISABLE_XET=1
 
 fish_add_path --global "$HOME/workspace/nio/skymuse/skymuse-workspace/projects/skymuse-jarvis/dist/developer-toolkit/bin"
+
+fish_add_path --global "$HOME/.queqiao/bin"
