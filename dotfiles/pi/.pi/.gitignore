@@ -1,0 +1,18 @@
+# Credentials and local model state
+/agent/auth.json
+/agent/models-store.json
+
+# Plugin state, dependencies and sessions
+/agent/mcp-last-seen-version.json
+/agent/mcp-onboarding.json
+/agent/pi-subagents/last-seen-version.json
+/agent/pi-web-access/last-seen-version.json
+/agent/npm/
+/context-mode/sessions/
+
+# Extensions and skills managed by external installers
+/agent/extensions/alma-live.ts
+/agent/extensions/orca-*.ts
+/agent/skills/alma-*/
+/agent/skills/ndb-cli/
+/agent/skills/tod-sso/
